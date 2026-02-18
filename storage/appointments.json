@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "patientId": 11,
+        "doctorId": 2,
+        "date": "2024-03-02",
+        "time": "01:00",
+        "status": "scheduled"
+    },
+    {
+        "id": 2,
+        "patientId": 10,
+        "doctorId": 1,
+        "date": "2024-03-02",
+        "time": "02:00",
+        "status": "scheduled"
+    }
+]
